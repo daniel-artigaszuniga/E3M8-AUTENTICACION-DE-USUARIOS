@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio de Sesión</title>
+</head>
+<body>
+  <h1>Inicio de Sesión</h1>
+
+  <!--
+    Formulario para iniciar sesión.
+
+    Al igual que en registro, el envío se manejará con fetch
+    desde cliente.js.
+  -->
+  <form id="formularioInicioSesion">
+    <label for="nombreUsuarioLogin">Nombre de usuario:</label>
+    <input
+      type="text"
+      id="nombreUsuarioLogin"
+      placeholder="Ingresa tu nombre de usuario"
+      required
+    >
+
+    <br><br>
+
+    <label for="contrasenaLogin">Contraseña:</label>
+    <input
+      type="password"
+      id="contrasenaLogin"
+      placeholder="Ingresa tu contraseña"
+      required
+    >
+
+    <br><br>
+
+    <button type="submit">Iniciar sesión</button>
+  </form>
+
+  <br>
+
+  <!--
+    Este botón servirá para probar la ruta protegida /perfil.
+    Solo funcionará correctamente si ya existe un token guardado.
+  -->
+  <button id="botonVerPerfil">Ver perfil protegido</button>
+
+  <!-- Mensaje general de inicio de sesión -->
+  <p id="mensajeInicioSesion"></p>
+
+  <!--
+    Aquí mostraremos el resultado de la ruta protegida,
+    por ejemplo los datos del usuario decodificados del token.
+  -->
+  <pre id="resultadoPerfil"></pre>
+
+  <script src="cliente.js"></script>
+</body>
+</html>

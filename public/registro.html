@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Usuario</title>
+</head>
+<body>
+  <h1>Registro de Usuario</h1>
+
+  <!--
+    Este formulario permite registrar un usuario nuevo.
+
+    No tiene action ni method tradicionales porque el envío
+    lo controlaremos con JavaScript usando fetch.
+  -->
+  <form id="formularioRegistro">
+    <label for="nombreUsuarioRegistro">Nombre de usuario:</label>
+    <input
+      type="text"
+      id="nombreUsuarioRegistro"
+      placeholder="Ingresa tu nombre de usuario"
+      required
+    >
+
+    <br><br>
+
+    <label for="contrasenaRegistro">Contraseña:</label>
+    <input
+      type="password"
+      id="contrasenaRegistro"
+      placeholder="Ingresa tu contraseña"
+      required
+    >
+
+    <br><br>
+
+    <button type="submit">Registrarse</button>
+  </form>
+
+  <!--
+    Aquí mostraremos mensajes al usuario:
+    éxito, error o validaciones.
+  -->
+  <p id="mensajeRegistro"></p>
+
+  <!--
+    Cargamos el archivo JavaScript que manejará la lógica del cliente.
+  -->
+  <script src="cliente.js"></script>
+</body>
+</html>
